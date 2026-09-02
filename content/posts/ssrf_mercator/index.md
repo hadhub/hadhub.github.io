@@ -9,7 +9,7 @@ description: "CVE-2026-49345 Server Side Request Forgery Portscan & Conditional 
 
 # SSRF inside Provider feature
 
-For PoC, check my github : https://github.com/hadhub/CVE-2026-49345-Mercator-SSRF
+For PoC, check my github : https://github.com/hadhub/cve/tree/master/CVE-2026-49345-Mercator-SSRF
 
 The advisory : https://github.com/sourcentis/mercator/security/advisories/GHSA-6q97-4q5r-96j6
 

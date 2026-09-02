@@ -169,7 +169,7 @@ CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
 
 Adding social engineering to make the XSS critical would, in my opinion, be too far-fetched. We would be leaving the context of exploitation due to human naivety and not via a second exploit.
 
-The two operating scripts are available here : https://github.com/hadhub/CVE-2026-27639-Mercator-XSS
+The two operating scripts are available here : https://github.com/hadhub/cve/tree/master/CVE-2026-27639-Mercator-XSS
 
 ---
 

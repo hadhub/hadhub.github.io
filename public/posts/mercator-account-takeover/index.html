@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en-us" class="h-full">
+<html lang="en" class="h-full">
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<meta name="language" content="en-us">
+<meta name="language" content="en">
 <meta name="theme-color" content="#BD5FFF">
 <script>
   
@@ -41,13 +41,13 @@
 <link rel="canonical" href="https://example.org/posts/mercator-account-takeover/">
 
 
-<link rel="alternate" hreflang="en-us" href="https://example.org/posts/mercator-account-takeover/"><link rel="alternate" hreflang="x-default" href="https://example.org/posts/mercator-account-takeover/">
+<link rel="alternate" hreflang="en" href="https://example.org/posts/mercator-account-takeover/"><link rel="alternate" hreflang="x-default" href="https://example.org/posts/mercator-account-takeover/">
 
 
 <meta name="robots" content="index, follow">
 
 <meta property="og:type" content="article">
-<meta property="og:locale" content="en_us">
+<meta property="og:locale" content="en">
 <meta property="og:title" content="CVE-2026-27639 Mercator : Account Takeover via Stored XSS | hadzah">
 <meta property="og:description" content="CVE-2026-27639 Stored XSS to admin account takeover in Mercator">
 <meta property="og:url" content="https://example.org/posts/mercator-account-takeover/">
@@ -82,7 +82,7 @@
 
   
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","email":"hadrien.chauder@proton.me","name":"Hadzah","sameAs":["https://github.com/hadhub","https://linkedin.com/in/hadrien-c"]},"dateModified":"2026-02-21T00:00:00Z","datePublished":"2026-02-21T00:00:00Z","description":"CVE-2026-27639 Stored XSS to admin account takeover in Mercator","headline":"CVE-2026-27639 Mercator : Account Takeover via Stored XSS","image":"https://example.org/images/avatar.png","inLanguage":"en-us","keywords":["cve","web","open-source","mercator"],"mainEntityOfPage":{"@id":"https://example.org/posts/mercator-account-takeover/","@type":"WebPage"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://example.org/images/avatar.png"},"name":"hadzah","url":"https://example.org/"},"timeRequired":"PT5M","url":"https://example.org/posts/mercator-account-takeover/","wordCount":990}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","email":"hadrien.chauder@proton.me","name":"Hadzah","sameAs":["https://github.com/hadhub","https://linkedin.com/in/hadrien-c"]},"dateModified":"2026-02-21T00:00:00Z","datePublished":"2026-02-21T00:00:00Z","description":"CVE-2026-27639 Stored XSS to admin account takeover in Mercator","headline":"CVE-2026-27639 Mercator : Account Takeover via Stored XSS","image":"https://example.org/images/avatar.png","inLanguage":"en","keywords":["cve","web","open-source","mercator"],"mainEntityOfPage":{"@id":"https://example.org/posts/mercator-account-takeover/","@type":"WebPage"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://example.org/images/avatar.png"},"name":"hadzah","url":"https://example.org/"},"timeRequired":"PT5M","url":"https://example.org/posts/mercator-account-takeover/","wordCount":990}</script>
 
 
 
@@ -167,7 +167,7 @@
 
 
 
-<link rel="stylesheet" href="/css/bundle.min.cd0c0a9058b351cc4cd6f7242b8849ed724ea17b18825bbec04f8774a9f71f07.css">
+<link rel="stylesheet" href="/css/bundle.min.2743befd4768fa5fc1311483bc78ee8c045a316dc07669263c40ba14a10ab3a7.css">
 
 
 
@@ -382,30 +382,30 @@
 <p>A low-privileged user (with the <code>User</code> role) can achieve a <strong>full administrator account takeover</strong> on Mercator by injecting a malicious script into the <code>contact_point</code> field when creating an entity.
 When an admin visits the entity listing page, the payload executes in their browser context, silently changing the admin password without any re-authentication.</p>
 <table>
-  <thead>
-      <tr>
-          <th></th>
-          <th></th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td><strong>Product</strong></td>
-          <td><a href="https://github.com/dbarzin/mercator">Mercator</a></td>
-      </tr>
-      <tr>
-          <td><strong>Version</strong></td>
-          <td>&lt;= 2026.03.01</td>
-      </tr>
-      <tr>
-          <td><strong>Type</strong></td>
-          <td><a href="https://cwe.mitre.org/data/definitions/79.html">CWE-79: Improper Neutralization of Input During Web Page Generation (&lsquo;Cross-site Scripting&rsquo;)</a></td>
-      </tr>
-      <tr>
-          <td><strong>CVSS 4.0</strong></td>
-          <td><strong>8.5</strong> — <code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></td>
-      </tr>
-  </tbody>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Product</strong></td>
+<td><a href="https://github.com/dbarzin/mercator">Mercator</a></td>
+</tr>
+<tr>
+<td><strong>Version</strong></td>
+<td>&lt;= 2026.03.01</td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td><a href="https://cwe.mitre.org/data/definitions/79.html">CWE-79: Improper Neutralization of Input During Web Page Generation (&lsquo;Cross-site Scripting&rsquo;)</a></td>
+</tr>
+<tr>
+<td><strong>CVSS 4.0</strong></td>
+<td><strong>8.5</strong> — <code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></td>
+</tr>
+</tbody>
 </table>
 <h3 id="prerequisites">Prerequisites</h3>
 <ul>
@@ -417,40 +417,40 @@ When an admin visits the entity listing page, the payload executes in their brow
 <p>Three fields accept unsanitized input and are rendered with <code>{!! !!}</code>, but <code>contact_point</code> is the most impactful: it is the only one reflected in <code>index.blade.php</code> (the entity listing), meaning the payload triggers as soon as any admin visits <code>/admin/entities</code>, no need to open a specific entity.
 The <code>description</code> field is also reflected in <code>ecosystem.blade.php</code>, but <code>entity_type</code> only appears in the detail view.</p>
 <table>
-  <thead>
-      <tr>
-          <th>Field</th>
-          <th>Validation</th>
-          <th>Rendered with <code>{!! !!}</code></th>
-          <th>Exploitable</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td><code>contact_point</code></td>
-          <td>None</td>
-          <td><code>index.blade.php</code>, <code>_details.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code>, <code>ecosystem.blade.php</code></td>
-          <td><strong>Yes, highest impact</strong> (reflected in entity listing)</td>
-      </tr>
-      <tr>
-          <td><code>description</code></td>
-          <td>None</td>
-          <td><code>_details.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code>, <code>ecosystem.blade.php</code></td>
-          <td><strong>Yes</strong>, detail + ecosystem report only</td>
-      </tr>
-      <tr>
-          <td><code>entity_type</code></td>
-          <td>None</td>
-          <td><code>_details.blade.php</code></td>
-          <td><strong>Yes</strong>, detail view only</td>
-      </tr>
-      <tr>
-          <td><code>security_level</code></td>
-          <td><code>integer</code></td>
-          <td><code>_details.blade.php</code>, <code>ecosystem.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code></td>
-          <td>No , type constraint blocks injection</td>
-      </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Field</th>
+<th>Validation</th>
+<th>Rendered with <code>{!! !!}</code></th>
+<th>Exploitable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>contact_point</code></td>
+<td>None</td>
+<td><code>index.blade.php</code>, <code>_details.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code>, <code>ecosystem.blade.php</code></td>
+<td><strong>Yes, highest impact</strong> (reflected in entity listing)</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>None</td>
+<td><code>_details.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code>, <code>ecosystem.blade.php</code></td>
+<td><strong>Yes</strong>, detail + ecosystem report only</td>
+</tr>
+<tr>
+<td><code>entity_type</code></td>
+<td>None</td>
+<td><code>_details.blade.php</code></td>
+<td><strong>Yes</strong>, detail view only</td>
+</tr>
+<tr>
+<td><code>security_level</code></td>
+<td><code>integer</code></td>
+<td><code>_details.blade.php</code>, <code>ecosystem.blade.php</code>, <code>edit.blade.php</code>, <code>create.blade.php</code></td>
+<td>No , type constraint blocks injection</td>
+</tr>
+</tbody>
 </table>
 <hr>
 <h2 id="workflows">Workflows</h2>
@@ -569,73 +569,73 @@ stateDiagram-v2
 <p>The CVSS 4.0 vector for this vulnerability is:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
 </span></span></code></pre></div><table>
-  <thead>
-      <tr>
-          <th>Metric</th>
-          <th>Value</th>
-          <th>Rationale</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td><strong>Attack Vector (AV)</strong></td>
-          <td>Network</td>
-          <td>Exploitable remotely through the web interface</td>
-      </tr>
-      <tr>
-          <td><strong>Attack Complexity (AC)</strong></td>
-          <td>Low</td>
-          <td>No special conditions required beyond standard access</td>
-      </tr>
-      <tr>
-          <td><strong>Attack Requirements (AT)</strong></td>
-          <td>None</td>
-          <td>No additional prerequisites beyond a valid low-privilege account</td>
-      </tr>
-      <tr>
-          <td><strong>Privileges Required (PR)</strong></td>
-          <td>Low</td>
-          <td>Requires a User-level account with entity creation permission</td>
-      </tr>
-      <tr>
-          <td><strong>User Interaction (UI)</strong></td>
-          <td>Passive</td>
-          <td>The administrator must visit vulnerable pages. (routine action, no click required)</td>
-      </tr>
-      <tr>
-          <td><strong>Confidentiality (VC)</strong></td>
-          <td>High</td>
-          <td>Attacker gains full access to the admin account and all application data</td>
-      </tr>
-      <tr>
-          <td><strong>Integrity (VI)</strong></td>
-          <td>High</td>
-          <td>Attacker can modify any data, change passwords, alter configurations</td>
-      </tr>
-      <tr>
-          <td><strong>Availability (VA)</strong></td>
-          <td>None</td>
-          <td>No direct denial of service</td>
-      </tr>
-      <tr>
-          <td><strong>Subsequent Confidentiality (SC)</strong></td>
-          <td>None</td>
-          <td>Impact is contained within the Mercator application</td>
-      </tr>
-      <tr>
-          <td><strong>Subsequent Integrity (SI)</strong></td>
-          <td>None</td>
-          <td>No downstream system impact</td>
-      </tr>
-      <tr>
-          <td><strong>Subsequent Availability (SA)</strong></td>
-          <td>None</td>
-          <td>No downstream system impact</td>
-      </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Attack Vector (AV)</strong></td>
+<td>Network</td>
+<td>Exploitable remotely through the web interface</td>
+</tr>
+<tr>
+<td><strong>Attack Complexity (AC)</strong></td>
+<td>Low</td>
+<td>No special conditions required beyond standard access</td>
+</tr>
+<tr>
+<td><strong>Attack Requirements (AT)</strong></td>
+<td>None</td>
+<td>No additional prerequisites beyond a valid low-privilege account</td>
+</tr>
+<tr>
+<td><strong>Privileges Required (PR)</strong></td>
+<td>Low</td>
+<td>Requires a User-level account with entity creation permission</td>
+</tr>
+<tr>
+<td><strong>User Interaction (UI)</strong></td>
+<td>Passive</td>
+<td>The administrator must visit vulnerable pages. (routine action, no click required)</td>
+</tr>
+<tr>
+<td><strong>Confidentiality (VC)</strong></td>
+<td>High</td>
+<td>Attacker gains full access to the admin account and all application data</td>
+</tr>
+<tr>
+<td><strong>Integrity (VI)</strong></td>
+<td>High</td>
+<td>Attacker can modify any data, change passwords, alter configurations</td>
+</tr>
+<tr>
+<td><strong>Availability (VA)</strong></td>
+<td>None</td>
+<td>No direct denial of service</td>
+</tr>
+<tr>
+<td><strong>Subsequent Confidentiality (SC)</strong></td>
+<td>None</td>
+<td>Impact is contained within the Mercator application</td>
+</tr>
+<tr>
+<td><strong>Subsequent Integrity (SI)</strong></td>
+<td>None</td>
+<td>No downstream system impact</td>
+</tr>
+<tr>
+<td><strong>Subsequent Availability (SA)</strong></td>
+<td>None</td>
+<td>No downstream system impact</td>
+</tr>
+</tbody>
 </table>
 <p>Adding social engineering to make the XSS critical would, in my opinion, be too far-fetched. We would be leaving the context of exploitation due to human naivety and not via a second exploit.</p>
-<p>The two operating scripts are available here : <a href="https://github.com/hadhub/CVE-2026-27639-Mercator-XSS">https://github.com/hadhub/CVE-2026-27639-Mercator-XSS</a></p>
+<p>The two operating scripts are available here : <a href="https://github.com/hadhub/cve/tree/master/CVE-2026-27639-Mercator-XSS">https://github.com/hadhub/cve/tree/master/CVE-2026-27639-Mercator-XSS</a></p>
 <hr>
 <h2 id="remedies">Remedies</h2>
 <p><a href="https://github.com/dbarzin">Didier Barzin</a> fixed this vulnerability by applying several modifications to the Mercator code base in various places:</p>
@@ -683,6 +683,14 @@ stateDiagram-v2
           </a>
         
 
+        
+          <a
+            href="/posts/ssrf_mercator/"
+            class="nav-link nav-next"
+            aria-label="Next post: CVE-2026-49345 Mercator : SSRF To Conditional RCE">
+            <span class="nav-label">Next</span>
+            <span class="nav-title">CVE-2026-49345 Mercator : SSRF To Conditional RCE</span>
+          </a>
         
       </nav>
     </article>
@@ -944,7 +952,7 @@ stateDiagram-v2
 
 
 
-<script src="/js/main.min.137938305a4255a5ce0531471a42b4448c4adb05e04052a70000719c0704d082.js" defer></script>
+<script src="/js/main.min.785d205d557c1f3c5d119ca2dc59acaa8fcf72df77805f2697e4a7fc2d117731.js" defer></script>
 
 <style>
    
