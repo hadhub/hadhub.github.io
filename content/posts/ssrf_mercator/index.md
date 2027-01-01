@@ -1,9 +1,9 @@
 ---
-title: "CVE-2026-49345 Mercator : SSRF To Conditional RCE"
+title: "SSRF To Conditional RCE - Mercator"
 date: "2026-05-21"
 draft: false
 author: "hadzah"
-tags: ["cve", "web", "open-source", "mercator"]
+tags: ["research", "web", "open-source", "mercator"]
 description: "CVE-2026-49345 Server Side Request Forgery Portscan & Conditional RCE"
 ---
 

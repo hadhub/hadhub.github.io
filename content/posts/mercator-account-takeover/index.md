@@ -1,9 +1,9 @@
 ---
-title: "CVE-2026-27639 Mercator : Account Takeover via Stored XSS"
+title: "Account Takeover via Stored XSS - Mercator"
 date: 2026-02-21
 draft: false
 author: "Hadzah"
-tags: ["cve", "web", "open-source", "mercator"]
+tags: ["research", "web", "open-source", "mercator"]
 description: "CVE-2026-27639 Stored XSS to admin account takeover in Mercator"
 ---
 

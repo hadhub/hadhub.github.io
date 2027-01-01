@@ -3,7 +3,7 @@ title: "Because reading JSON at 2 a.m. is a no-go."
 date: 2026-02-20
 draft: false
 author: "Hadzah"
-tags: ["tools", "research"]
+tags: ["tools", "whitebox"]
 description: "From Sarif to TODOLIST"
 ---
 

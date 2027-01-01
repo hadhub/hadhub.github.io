@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cve on hadzah</title>
+		<link>http://localhost:1313/tags/cve/</link>
+		<description>Recent content in Cve on hadzah</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 21 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/cve/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Leak PII via JSON DSL - Mercator</title>
+				<link>http://localhost:1313/posts/pii_leak_mercator/</link>
+				<pubDate>Thu, 21 May 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/pii_leak_mercator/</guid>
+				<description>&lt;h1 id=&#34;pii-extraction-via-json-dsl-query&#34;&gt;PII Extraction via JSON DSL query&lt;/h1&gt;&#xA;&lt;p&gt;For PoC, check my github : &lt;a href=&#34;https://github.com/hadhub/cve/tree/master/CVE-2026-49344-Mercator-JSON-DSL&#34;&gt;https://github.com/hadhub/cve/tree/master/CVE-2026-49344-Mercator-JSON-DSL&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;The advisory : &lt;a href=&#34;https://github.com/sourcentis/mercator/security/advisories/GHSA-q3r8-3h7c-96w3&#34;&gt;https://github.com/sourcentis/mercator/security/advisories/GHSA-q3r8-3h7c-96w3&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;description&#34;&gt;Description&lt;/h2&gt;&#xA;&lt;p&gt;Mercator embeds a &amp;ldquo;Query Engine&amp;rdquo;.&#xA;This feature allows users to enter a JSON DSL that describes a query against the application&amp;rsquo;s Eloquent models.&#xA;The DSL accepts the keys &lt;code&gt;from&lt;/code&gt;, &lt;code&gt;select&lt;/code&gt;, &lt;code&gt;filters&lt;/code&gt;, &lt;code&gt;traverse&lt;/code&gt; and &lt;code&gt;output&lt;/code&gt;.&#xA;The engine translates the DSL into an Eloquent query and returns the rows in JSON.&lt;/p&gt;&#xA;&lt;p&gt;The &lt;code&gt;QueryController::execute()&lt;/code&gt; method initially performs no access control on the target model.&#xA;The engine applies no allowlist on the reachable models.&#xA;Any authenticated account can therefore query the &lt;code&gt;users&lt;/code&gt; table along with any model class declared under &lt;code&gt;app/Models/&lt;/code&gt;.&#xA;The direct consequence is full disclosure of the application&amp;rsquo;s account directory.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

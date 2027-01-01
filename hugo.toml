@@ -13,9 +13,11 @@ theme = "mana"
   heroTitleLine2 = "Enjoy reading!"    # Second line of hero title (optional)
 
 [params.social]
+  email = "hadrien.chauder@proton.me"
   github = "https://github.com/hadhub"
   linkedin = "https://linkedin.com/in/hadrien-c"
-  email = "hadrien.chauder@proton.me"
+  twitch = "https://www.twitch.tv/hadzah_fr"
+  youtube = "https://www.youtube.com/@hadzah_fr"
 
 [params.avatar]
   [params.avatar.home]

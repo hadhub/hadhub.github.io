@@ -1,9 +1,9 @@
 ---
-title: "CVE-2026-49344 Mercator : Leak PII via JSON DSL"
+title: "Leak PII via JSON DSL - Mercator"
 date: "2026-05-21"
 draft: false
 author: "hadzah"
-tags: ["cve", "web", "open-source", "mercator"]
+tags: ["research", "web", "open-source", "mercator"]
 description: "CVE-2026-49344 Leak PII via JSON DSL"
 ---
 
